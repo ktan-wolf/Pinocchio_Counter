@@ -1,0 +1,15 @@
+
+# Rust build artifacts
+/target
+**/*.rs.bk
+
+# Cargo package files
+Cargo.lock
+
+# Ledger/test data you don't want in Git
+/test-ledger
+
+# OS or editor files
+.DS_Store
+*.swp
+
